@@ -15,7 +15,7 @@ coil = "3.6.3"
 # own minimum for them and Gradle takes whichever is higher, the BOM's or this
 # one's. Check what a material3 bump brings with it.
 m3 = "1.5.0-rc01"
-nav3 = "1.2.1"
+nav3 = "1.2.2"
 navigationevent = "1.2.0"
 # Governs every androidx.compose.* artifact below; none of them pin a version.
 compose-bom = "2026.09.00"
